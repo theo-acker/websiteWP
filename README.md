@@ -1,1 +1,3 @@
+## Création d'un site web 
 Squelette du site "https://mvauchez.github.io/livre-blanc/"
+En savoir plus sur la création de ce site : https://vitrinetheoa.fr/collab/livre-blanc.php
